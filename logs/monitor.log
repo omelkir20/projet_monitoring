@@ -1,0 +1,6 @@
+{"type": "service_down", "target": "nginx", "details": "inactive", "action": "restart_attempt", "timestamp": "2025-11-29T19:09:56.687268"}
+{"type": "service_restart_result", "target": "nginx", "details": "active", "action": "restart_result", "timestamp": "2025-11-29T19:09:56.856545"}
+{"type": "service_down", "target": "nginx", "details": "inactive", "action": "restart_attempt", "timestamp": "2025-11-29T19:11:58.984322"}
+{"type": "service_restart_result", "target": "nginx", "details": "active", "action": "restart_result", "timestamp": "2025-11-29T19:11:59.093158"}
+{"type": "service_down", "target": "nginx", "details": "inactive", "action": "restart_attempt", "timestamp": "2025-11-29T19:32:25.784083"}
+{"type": "service_restart_result", "target": "nginx", "details": "active", "action": "restart_result", "timestamp": "2025-11-29T19:32:25.890009"}
